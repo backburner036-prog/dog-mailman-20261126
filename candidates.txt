@@ -1,0 +1,87 @@
+# 24 draf — The Dog Reviews the Mailman (6 premis x 4 sudut)
+# Bounty: u-motasimfuad-the-dog-reviews-the-mailman-87608f85 | cap <200 karakter, target 120-180
+# Format ulasan bintang + detail sensorik anjing + twist di akhir; tanpa klise stok.
+
+# P1: Bintang 1: dendam gagal gigit — 3 tahun tidak pernah berhasil menggigit tukang pos.
+
+[P1A] (136 karakter)
+One star. He comes every day, I bark my lungs out, and in three years I have never once sunk a tooth into him. The fence is on his side.
+
+[P1B] (120 karakter)
+One star. Three years of daily ambushes and I have never bitten him once. He knows the exact reach of my leash. Cheater.
+
+[P1C] (127 karakter)
+One star. He taunts me by strolling past the gate every day, just out of biting range, like he measured it. Coward's precision.
+
+[P1D] (121 karakter)
+One star. I have chased him down the driveway 400 times and never caught a single ankle. He runs like he trains for this.
+
+# P2: Bintang 1/2: paket 'dicuri' dari teras — tukang pos pencuri menurut anjing.
+
+[P2A] (121 karakter)
+One star. He steals my packages off the porch every single day and my human thanks him for it. I am living with traitors.
+
+[P2B] (130 karakter)
+Two stars. He keeps stealing the boxes that smell like treats and handing them to my human. Worst thief ever. Great timing though.
+
+[P2C] (125 karakter)
+One star. Every day he takes the box off my porch and my human pays him with a smile. I have filed 300 complaints. All barks.
+
+[P2D] (120 karakter)
+One star. The boxes arrive smelling of biscuits, he carries them off, and my human calls it delivery. I call it a heist.
+
+# P3: Bintang 5: disuap biskuit — anjing mengkhianati dendamnya sendiri.
+
+[P3A] (128 karakter)
+Five stars. He bribes me with a biscuit every morning, so I have officially sold out my three-year grudge. Worth it. Every time.
+
+[P3B] (123 karakter)
+Five stars. He slips me a treat through the gate, and suddenly my sworn enemy is my favourite human. I have no honour left.
+
+[P3C] (140 karakter)
+Five stars. One biscuit a day and I let him walk past my gate like he owns the place. My ancestors are ashamed. I am not. The biscuit helps.
+
+[P3D] (128 karakter)
+Five stars. He buys my silence with biscuits, and I pretend not to notice the betrayal. The grudge was never that strong anyway.
+
+# P4: Bintang 1/2: ekor bergoyang padahal dendam — tubuh mengkhianati anjing.
+
+[P4A] (120 karakter)
+One star. I hate him. My tail disagrees, it wags every time he shows up, and now he thinks we are friends. Traitor tail.
+
+[P4B] (120 karakter)
+One star. I bark at him with everything I have, but my tail wags, and he just laughs. I need a tail that keeps a grudge.
+
+[P4C] (127 karakter)
+One star. Every day I swear this is the day I scare him off, and every day my tail betrays me first. He knows. He always knows.
+
+[P4D] (122 karakter)
+Two stars. I guard this gate with my life, but my tail wags when he comes, so he walks in like a friend. I blame the tail.
+
+# P5: Bintang 1-3: bau tukang pos seperti semua anjing di rute — penyelidikan hidung.
+
+[P5A] (130 karakter)
+Three stars. He smells like every dog on his route, so I cannot tell if he is one mailman or twelve dogs in a uniform. Suspicious.
+
+[P5B] (125 karakter)
+Two stars. He arrives smelling of six other dogs, then expects me to take him seriously. I have sniffed the evidence. Guilty.
+
+[P5C] (128 karakter)
+One star. He wears the smell of every dog on the street like a trophy, then has the nerve to walk past MY gate. Rude. Very rude.
+
+[P5D] (125 karakter)
+Three stars. I sniffed him once: bacon, rain, and at least four other dogs. Either he is a mailman or a very busy dog indeed.
+
+# P6: Bintang 1/2: gonggongan di gerbang tidak pernah ditakuti — harga diri anjing terluka.
+
+[P6A] (124 karakter)
+One star. I bark at the gate every day at full volume and he has never once flinched. Either he is deaf or he is mocking me.
+
+[P6B] (127 karakter)
+One star. My gate bark is my masterpiece, loud, terrifying, perfect, and he just waves. He waves. At my masterpiece. Every day.
+
+[P6C] (130 karakter)
+Two stars. I have barked at him 900 times and he still walks up like the gate is a suggestion. My whole security system is a joke.
+
+[P6D] (132 karakter)
+One star. He strolls past my loudest bark like it is background music, and my human laughs. I am the only one taking this seriously.

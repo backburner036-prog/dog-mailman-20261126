@@ -1,0 +1,29 @@
+PASS 1 (maju) top-8:
+  P1A: 17.0  (4.5, 5.0, 4.5, 3.0)
+  P3A: 17.0  (4.5, 5.0, 4.5, 3.0)
+  P4A: 17.0  (4.5, 5.0, 4.5, 3.0)
+  P6B: 17.0  (4.5, 5.0, 4.5, 3.0)
+  P2D: 16.5  (4.5, 4.5, 4.5, 3.0)
+  P3C: 16.5  (4.5, 4.5, 4.5, 3.0)
+  P5D: 16.5  (4.5, 4.5, 4.5, 3.0)
+  P1B: 15.5  (4.0, 4.5, 4.0, 3.0)
+PASS 2 (balik) top-8:
+  P1A: 17.0  (4.5, 5.0, 4.5, 3.0)
+  P3A: 17.0  (4.5, 5.0, 4.5, 3.0)
+  P4A: 17.0  (4.5, 5.0, 4.5, 3.0)
+  P6B: 17.0  (4.5, 5.0, 4.5, 3.0)
+  P2D: 16.5  (4.5, 4.5, 4.5, 3.0)
+  P3C: 16.5  (4.5, 4.5, 4.5, 3.0)
+  P5D: 16.5  (4.5, 4.5, 4.5, 3.0)
+  P1B: 15.5  (4.0, 4.5, 4.0, 3.0)
+Top-1 pass1=P1A pass2=P1A -> STABIL
+Head-to-head top-4 (menang): {'P6B': 3, 'P1A': 2, 'P4A': 1, 'P3A': 0}
+Pemenang H2H top-4: P6B
+pemardrop: 144 karakter
+  P6B vs pemardrop: MENANG
+  P1A vs pemardrop: MENANG tipis
+  P4A vs pemardrop: MENANG tipis
+  P3A vs pemardrop: KALAH
+Kelompok seri 17.0 stabil di kedua pass: ['P1A', 'P3A', 'P4A', 'P6B']; H2H memutuskan -> P6B
+FINAL TOP-1: P6B (127 karakter)
+One star. My gate bark is my masterpiece, loud, terrifying, perfect, and he just waves. He waves. At my masterpiece. Every day.
